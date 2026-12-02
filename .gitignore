@@ -5,6 +5,8 @@
 
 #server
 server/
+instructor_solutions/
+broker_setup/certs/
 
 # Directory metadata
 .directory
@@ -79,3 +81,55 @@ Desktop.ini
 *.workspace # General workspace files, can be from various tools
 *.suo       # Visual Studio Solution User Options
 *.sln.docstates # Visual Studio
+
+# Keys and editor settings
+*.key
+.vscode/settings.json
+
+# Compilación y entorno ESP-IDF
+
+build/
+
+sdkconfig
+
+sdkconfig.old
+
+managed_components/
+
+dependencies.lock
+
+
+
+# Credenciales y certificados reales del proyecto (NO SUBIR)
+
+main/lab_credentials.h
+
+main/lab_certificates.h
+
+broker_setup/certs/*.key
+
+broker_setup/certs/*.crt
+
+broker_setup/certs/*.csr
+
+broker_setup/certs/*.srl
+
+broker_setup/certs/san.ext
+
+*.pem
+
+*.key
+
+*.crt
+
+
+
+# Entornos virtuales y archivos temporales del sistema
+
+venv/
+
+.venv/
+
+__pycache__/
+
+.DS_Store

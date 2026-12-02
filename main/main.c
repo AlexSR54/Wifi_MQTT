@@ -30,11 +30,11 @@ static const char *TAG = "LAB_MAIN";
  * ============================================================================ */
 
 /* 1. Classroom Wi-Fi Credentials (2.4 GHz network required for ESP32) */
-#define LAB_WIFI_SSID           "YOUR_LAB_WIFI_SSID"
-#define LAB_WIFI_PASS           "YOUR_LAB_WIFI_PASSWORD"
+#define LAB_WIFI_SSID           "Redmi 15"
+#define LAB_WIFI_PASS           "sesenta."
 
 /* 2. Student / Team Identifier for FastAPI Device Enrollment */
-#define LAB_STUDENT_ID          "team_01_alice_bob"
+#define LAB_STUDENT_ID          "Jhon Salazar"
 
 /* 3. Weather REST API Endpoint (GET)
  *    Option A (Recommended for Lab - No API Key Needed!): Open-Meteo Plain HTTP endpoint
@@ -51,7 +51,7 @@ static const char *TAG = "LAB_MAIN";
 #define LAB_ENABLE_STEP_1_SCAN      1   /* Module 1: 802.11 AP Scan */
 #define LAB_ENABLE_STEP_2_CONNECT   1   /* Module 2: Station Connect + DHCP */
 #define LAB_ENABLE_STEP_3_GET_API   1   /* Module 3: HTTP GET Weather API */
-#define LAB_ENABLE_STEP_4_POST_API  1   /* Module 4: HTTP POST FastAPI Enrollment */
+#define LAB_ENABLE_STEP_4_POST_API  0   /* Module 4: HTTP POST FastAPI Enrollment */
 
 /* ============================================================================
  * APPLICATION ENTRY POINT
