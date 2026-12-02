@@ -30,8 +30,8 @@ static const char *TAG = "LAB_MAIN";
  * ============================================================================ */
 
 /* 1. Classroom Wi-Fi Credentials (2.4 GHz network required for ESP32) */
-#define LAB_WIFI_SSID           "Redmi 15"
-#define LAB_WIFI_PASS           "sesenta."
+#define LAB_WIFI_SSID           "YOUR_LAB_WIFI_SSID"
+#define LAB_WIFI_PASS           "YOUR_LAB_WIFI_PASSWORD"
 
 /* 2. Student / Team Identifier for FastAPI Device Enrollment */
 #define LAB_STUDENT_ID          "Jhon Salazar"
