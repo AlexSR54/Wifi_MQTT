@@ -1,0 +1,16 @@
+#pragma once
+
+static const char *LAB_CA_CERT_PEM =
+"-----BEGIN CERTIFICATE-----\n"
+"/* PEGAR AQUI EL CONTENIDO DE ca.crt */\n"
+"-----END CERTIFICATE-----\n";
+
+static const char *LAB_CLIENT_CERT_PEM =
+"-----BEGIN CERTIFICATE-----\n"
+"/* PEGAR AQUI EL CONTENIDO DE client.crt */\n"
+"-----END CERTIFICATE-----\n";
+
+static const char *LAB_CLIENT_KEY_PEM =
+"-----BEGIN PRIVATE KEY-----\n"
+"/* PEGAR AQUI EL CONTENIDO DE client.key */\n"
+"-----END PRIVATE KEY-----\n";
